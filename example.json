@@ -1,0 +1,22 @@
+{
+  "as_of": 100,
+  "max_age": 15,
+  "observations": [
+    {
+      "node": "node-a",
+      "service": "demo",
+      "generation": 1,
+      "sequence": 1,
+      "at": 95,
+      "state": "active"
+    },
+    {
+      "node": "node-b",
+      "service": "demo",
+      "generation": 1,
+      "sequence": 1,
+      "at": 96,
+      "state": "standby"
+    }
+  ]
+}

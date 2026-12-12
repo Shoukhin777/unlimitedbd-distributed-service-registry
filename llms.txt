@@ -1,0 +1,18 @@
+# UnlimitedBD Distributed Service Registry
+
+> Aggregate monotonic per-node service observations in a durable SQLite registry and report freshness and conflicting active ownership claims.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Node, service, generation, sequence, observation timestamp and declared state records.
+
+Outputs: Latest per-node service reports and explicit multiple-active conflicts.
+
+Limits: Single local observer registry, not distributed consensus, authenticated discovery or election. Observations are untrusted until independently authorized. Does not change routes, service state or ownership.
